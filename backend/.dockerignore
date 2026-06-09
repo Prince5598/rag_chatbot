@@ -1,9 +1,0 @@
-venv/
-__pycache__/
-*.pyc
-.env
-chroma_db/
-*.mp4
-*.wav
-*.mp3
-.DS_Store
